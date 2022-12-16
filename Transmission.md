@@ -15,9 +15,9 @@ services:
       - PGID=100
       - TZ=Europe/Moscow
     volumes:
-      - /srv/dev-disk-by-uuid-1a192a26-3a0a-4bc6-8b4c-c4c01f8a1208/Transmission:/downloads
-      - /srv/dev-disk-by-uuid-1a192a26-3a0a-4bc6-8b4c-c4c01f8a1208/Transmission/watch:/watch
-      - /srv/dev-disk-by-uuid-1a192a26-3a0a-4bc6-8b4c-c4c01f8a1208/Transmission/settings:/config
+      - /srv/dev-disk-by-uuid-3b84a32d-e677-4cb8-aa43-fe41c55862b9/public/Transmission:/downloads
+      - /srv/dev-disk-by-uuid-3b84a32d-e677-4cb8-aa43-fe41c55862b9/public/Transmission/watch:/watch
+      - /srv/dev-disk-by-uuid-3b84a32d-e677-4cb8-aa43-fe41c55862b9/public/Transmission/settings:/config
 ```
 В папке с файлом выполнить команду `docker compose create`
 
