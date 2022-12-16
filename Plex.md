@@ -1,4 +1,4 @@
-### Сборка докер-контейнера Plex для [Open Media Vault](omv.md).
+### Сборка докер-контейнера Plex для [Open Media Vault](https://github.com/kuzminem/home-server/wiki/Open-Media-Vault).
 
 Файл docker-compose.yml.
 ```
