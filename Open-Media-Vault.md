@@ -6,7 +6,7 @@ deb http://mirror.yandex.ru/debian bullseye main
 deb http://mirror.yandex.ru/debian bullseye-updates main
 deb http://mirror.yandex.ru/debian-security bullseye-security main
 ```
-Закомментить единственную строку в `nano /etc/apt/sources.list.d/openmediavault-kernel-backports.list`
+Закоментить единственную строку в `nano /etc/apt/sources.list.d/openmediavault-kernel-backports.list`
 
 Установить extras: `wget -O - https://github.com/OpenMediaVault-Plugin-Developers/packages/raw/master/install | bash`
 
@@ -15,7 +15,7 @@ System - omv-extras
 * apt clean
 
 Выключить vault.
-Удалить cdrom, отредактировать прорядок загрузки.
+Удалить cdrom, отредактировать порядок загрузки.
 Включить.
 
 Установить плагин miniDLNA.
