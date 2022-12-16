@@ -1,3 +1,8 @@
+### Установка.
+Устанавливаем в Proxmox.
+или качаем образ и выкладываем в папку
+или указываем путь к образу
+
 ### Подключить репозиторий Яндекс.
 
 Отредактировать список репозиториев: `nano /etc/apt/sources.list`
@@ -6,9 +11,11 @@ deb http://mirror.yandex.ru/debian bullseye main
 deb http://mirror.yandex.ru/debian bullseye-updates main
 deb http://mirror.yandex.ru/debian-security bullseye-security main
 ```
-Закоментить единственную строку в `nano /etc/apt/sources.list.d/openmediavault-kernel-backports.list`
+Закомментить единственную строку в `nano /etc/apt/sources.list.d/openmediavault-kernel-backports.list`
 
 Установить extras: `wget -O - https://github.com/OpenMediaVault-Plugin-Developers/packages/raw/master/install | bash`
+
+Удалить deb-пакет.
 
 System - omv-extras
 * Settings - [ ] Backports
@@ -18,7 +25,7 @@ System - omv-extras
 Удалить cdrom, отредактировать порядок загрузки.
 Включить.
 
-Установить плагин miniDLNA.
+Установить плагин miniDLNA. Ещё есть полезный плагин для сброса разрешений на папки.
 
 Обновиться.
 
