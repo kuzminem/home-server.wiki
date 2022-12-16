@@ -1,5 +1,3 @@
-# proxmox.
-
 ### Установка.
 
 * Качаем образ: [ISO Images](https://www.proxmox.com/en/downloads/category/iso-images-pve).
