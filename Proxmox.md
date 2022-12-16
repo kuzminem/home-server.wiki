@@ -19,6 +19,7 @@ deb http://mirror.yandex.ru/debian-security bullseye-security main
 ### Папки.
 
 * `/var/lib/vz/template/iso/` &mdash; образы гостевых систем.
+Datacenter - proxmox - local (proxmox) - ISO Images.
 
 ### Пробросить диск в виртуальную машину.
 
