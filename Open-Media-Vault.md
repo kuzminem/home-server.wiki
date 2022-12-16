@@ -1,6 +1,6 @@
 ### Установка.
 Устанавливаем в Proxmox. Вариантов два:
-1. Качаем образ и выкладываем в папку `/var/lib/vz/template/iso/`
+1. Качаем [образ](https://sourceforge.net/projects/openmediavault/files/latest/download) и выкладываем в папку `/var/lib/vz/template/iso/`
 2. Указываем путь к образу `https://sourceforge.net/projects/openmediavault/files/6.0.24` `openmediavault_6.0.24-amd64.iso`
 
 ### Подключить репозиторий Яндекс.
