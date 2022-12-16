@@ -15,7 +15,7 @@ deb http://mirror.yandex.ru/debian-security bullseye-security main
 
 Установить extras: `wget -O - https://github.com/OpenMediaVault-Plugin-Developers/packages/raw/master/install | bash`
 
-Удалить deb-пакет.
+Удалить deb-пакет из домашней папки root: `rm openmediavault-omvextrasorg_latest_all6.deb`
 
 System - omv-extras
 * Settings - [ ] Backports
