@@ -1,7 +1,7 @@
 ### Сборка докер-контейнера Plex для [Open Media Vault](https://github.com/kuzminem/home-server/wiki/Open-Media-Vault).
 
 Файл docker-compose.yml.
-```
+```yml
 version: "2.1"
 services:
   plex:
