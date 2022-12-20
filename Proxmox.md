@@ -29,9 +29,9 @@ Datacenter - proxmox - local (proxmox) - ISO Images.
 
 `qm set 200 -scsi1 /dev/disk/by-id/usb-ST320005_42AS_98765432100C-0:0`
 
-### Разное.
+### Выключить виртуальную машину.
 
-Выключить виртуальную машину из консоли: `qm stop 100`
+`qm stop 100`
 
 ### Подключить жёсткий диск.
 
@@ -45,23 +45,3 @@ UUID=1a192a26-3a0a-4bc6-8b4c-c4c01f8a1208 /mnt/public ext4 nodev,noexec 0 2
 ```
 
 Смонтировать диски, указанные в fstab: `mount -a`
-
-### Права на папки.
-
-Посмотреть права: `ls -l /mnt/public`
-
-Смена владельца: `chown -R root:root /mnt/public`
-
-Дать права:
-```
-chmod -R a-x /mnt/public
-chmod -R a+rwX /mnt/public
-```
-
-### Управление правами ACL (Access Control List).
-
-Установка: `apt install acl`
-
-Посмотреть права ACL: `getfacl /mnt/public`
-
-Удалить права ACL: `setfacl -b /mnt/public/APP`
