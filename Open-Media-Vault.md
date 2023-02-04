@@ -44,3 +44,10 @@ Services - SMB/CIFS
 
 System - omv-extras
 * Portainer - Install
+
+### Ошибка с запуском docker.
+
+Если ругается на apparmor, то
+```
+apt install apparmor-utils
+```
