@@ -1,16 +1,20 @@
 ### Установка.
+
 Устанавливаем в Proxmox. Вариантов два:
+
 1. Качаем [образ](https://sourceforge.net/projects/openmediavault/files/latest/download) и выкладываем в [папку](https://github.com/kuzminem/home-server/wiki/Proxmox#%D0%BF%D0%B0%D0%BF%D0%BA%D0%B8) `/var/lib/vz/template/iso/`
 2. Указываем путь к образу `https://sourceforge.net/projects/openmediavault/files/6.0.24` `openmediavault_6.0.24-amd64.iso`
 
 ### Подключить репозиторий Яндекс.
 
-Отредактировать список репозиториев: `nano /etc/apt/sources.list`
+Отредактировать список репозиториев: apt edit-sources (nano /etc/apt/sources.list).
+
 ```
 deb http://mirror.yandex.ru/debian bullseye main
 deb http://mirror.yandex.ru/debian bullseye-updates main
 deb http://mirror.yandex.ru/debian-security bullseye-security main
 ```
+
 Закомментить единственную строку в `nano /etc/apt/sources.list.d/openmediavault-kernel-backports.list`
 
 Установить extras: `wget -O - https://github.com/OpenMediaVault-Plugin-Developers/packages/raw/master/install | bash`
