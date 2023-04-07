@@ -9,7 +9,9 @@
 
 ### Подключить репозиторий Яндекс.
 
-Отредактировать список репозиториев: `nano /etc/apt/sources.list`
+
+Отредактировать список репозиториев: `sudo apt edit-sources` (nano /etc/apt/sources.list).
+
 ```
 deb http://mirror.yandex.ru/debian bullseye main
 deb http://mirror.yandex.ru/debian bullseye-updates main
