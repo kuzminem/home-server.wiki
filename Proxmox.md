@@ -24,6 +24,14 @@ Datacenter &mdash; proxmox &mdash; local (proxmox) &mdash; ISO Images.
 
 `/var/lib/vz/template/iso/` &mdash; образы гостевых систем.
 
+Копирование образа:
+
+1. Остановить OpenMediaVault.
+2. Смонтировать диск: `mount UUID="3b84a32d-e677-4cb8-aa43-fe41c55862b9" /mnt/public`
+3. `cp /mnt/public/public/ISO/Linux/Fedora-Workstation-Live-x86_64-38-1.6.iso /var/lib/vz/template/iso/`
+4. `umount /mnt/public`
+5. Запустить OpenMediaVault.
+
 ### Пробросить диск в виртуальную машину.
 
 `ls -l /dev/disk/by-id/`
