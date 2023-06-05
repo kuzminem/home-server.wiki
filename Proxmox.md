@@ -46,7 +46,7 @@ Datacenter &mdash; proxmox &mdash; local (proxmox) &mdash; ISO Images.
 
 ### Подключить жёсткий диск.
 
-Посмотреть диски `lsblk` и UUID `blkid`
+Делаем `lsblk`. Видим, что нам нужен `sdb1`. Делаем `blkid /dev/sdb1`, видим нужный UUID.
 
 Отредактировать список автоматически монтируемых дисков: `nano /etc/fstab`
 
