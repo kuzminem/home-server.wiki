@@ -2,4 +2,4 @@
    * Указываем зеркало `http://mirror.yandex.ru/ubuntu/`.
    * Не делаем LVM.
    * Включаем OpenSSH сервер.
-   * Выбираем microk8s и docker.
+   * Выбираем microk8s.
