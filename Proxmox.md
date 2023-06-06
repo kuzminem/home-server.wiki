@@ -22,7 +22,7 @@ deb http://mirror.yandex.ru/debian-security bullseye-security main
 
 Datacenter &mdash; proxmox &mdash; local (proxmox) &mdash; ISO Images.
 
-Нужно делать как-то так: `qm importdisk 9000 focal-server-cloudimg-amd64.img local-lvm`
+Посмотреть, что делает `qm importdisk`.
 
 `/var/lib/vz/template/iso/` &mdash; образы гостевых систем.
 
