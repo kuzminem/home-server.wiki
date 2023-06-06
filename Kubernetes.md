@@ -1,1 +1,1 @@
-Kubernetes
+1. Ставим Ubuntu Server (minimized).
