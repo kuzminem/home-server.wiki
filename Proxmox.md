@@ -22,8 +22,6 @@ deb http://mirror.yandex.ru/debian-security bullseye-security main
 
 Datacenter &mdash; proxmox &mdash; local (proxmox) &mdash; ISO Images.
 
-Посмотреть, что делает `qm importdisk`.
-
 `/var/lib/vz/template/iso/` &mdash; образы гостевых систем.
 
 Копирование образа:
