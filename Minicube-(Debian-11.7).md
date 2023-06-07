@@ -1,7 +1,3 @@
-Debian 11.7.
-
-### Установка Minikube.
-
 ```
 sudo apt install gnupg
 
