@@ -1,4 +1,4 @@
-## Ставим Debian.
+Debian 11.7.
 
 ### Установка Minikube.
 
