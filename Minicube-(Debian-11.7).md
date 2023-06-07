@@ -1,3 +1,5 @@
+`sudo apt install docker` или `sudo apt install docker.io`
+
 ```
 sudo apt install gnupg
 
