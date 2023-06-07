@@ -2,7 +2,9 @@
 
 ### Установка Minikube.
 
-1. Установка kubectl:
+1. Установка **curl**:
+
+2. Установка **kubectl**:
 ```
 sudo apt-get update && sudo apt-get install -y apt-transport-https
 curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
