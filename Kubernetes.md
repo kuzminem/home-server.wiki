@@ -1,6 +1,6 @@
 ### Ставим Debian.
 
-# Установка Minikube.
+### Установка Minikube.
 
 1. Установка kubectl:
 ```
