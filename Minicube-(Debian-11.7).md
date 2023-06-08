@@ -24,6 +24,6 @@ sudo mkdir -p /usr/local/bin/
 sudo install minikube /usr/local/bin/
 ```
 
-`https://github.com/kuzminem/home-server/blob/master/cri-dockerd.sh`
+Собрать cri-dockerd: [cri-dockerd.sh](https://github.com/kuzminem/home-server/blob/master/cri-dockerd.sh)
 
 `minikube start --vm-driver=docker`
