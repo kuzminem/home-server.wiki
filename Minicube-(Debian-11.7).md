@@ -1,6 +1,6 @@
-`sudo apt install docker` или `sudo apt install docker.io`
-
 ```
+sudo apt install docker.io
+
 sudo apt install gnupg
 
 sudo apt install curl
