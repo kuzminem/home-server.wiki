@@ -16,19 +16,3 @@ sudo dpkg -i minikube_latest_amd64.deb
 
 minikube start --vm-driver=docker
 ```
-
-```
-sudo apt install conntrack
-
-VERSION="v1.26.0"
-wget https://github.com/kubernetes-sigs/cri-tools/releases/download/$VERSION/crictl-$VERSION-linux-amd64.tar.gz
-sudo tar zxvf crictl-$VERSION-linux-amd64.tar.gz -C /usr/local/bin
-rm -f crictl-$VERSION-linux-amd64.tar.gz
-```
-
-Собрать cri-dockerd: [cri-dockerd.sh](https://github.com/kuzminem/home-server/blob/master/cri-dockerd.sh)
-
-```
-wget https://github.com/kuzminem/home-server/blob/master/cri-dockerd.sh
-sudo ./cri-dockerd.sh
-```
