@@ -2,6 +2,7 @@
 sudo apt install -y curl
 curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube_latest_amd64.deb
 sudo dpkg -i minikube_latest_amd64.deb
+rm minikube_latest_amd64.deb
 
 sudo apt install -y gnupg
 curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
