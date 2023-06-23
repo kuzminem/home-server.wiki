@@ -1,6 +1,6 @@
 ### Сборка докер-контейнера Plex для [Open Media Vault](https://github.com/kuzminem/home-server/wiki/Open-Media-Vault).
 
-Путь volumes можно посмотреть в Open Media Vault - Storage - Shared Folders.
+volumes можно посмотреть в Open Media Vault - Storage - Shared Folders.
 
 Файл docker-compose.yml.
 ```yml
