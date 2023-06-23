@@ -21,3 +21,5 @@ services:
 В папке с файлом выполнить команду `docker compose create`
 
 ### Настройка.
+
+`http://192.168.1.21/32400/manage`
