@@ -1,5 +1,7 @@
 ### Сборка докер-контейнера Plex для [Open Media Vault](https://github.com/kuzminem/home-server/wiki/Open-Media-Vault).
 
+Путь volumes можно посмотреть в Open Media Vault - Storage - Shared Folders.
+
 Файл docker-compose.yml.
 ```yml
 version: "2.1"
@@ -16,7 +18,7 @@ services:
       - VERSION=docker
       - TZ=Europe/Moscow
     volumes:
-      - /srv/dev-disk-by-uuid-1a192a26-3a0a-4bc6-8b4c-c4c01f8a1208/Plex:/mnt/plex
+      - /srv/dev-disk-by-uuid-3b84a32d-e677-4cb8-aa43-fe41c55862b9/public/Plex:/mnt/plex
 ```
 В папке с файлом выполнить команду `docker compose create`
 
