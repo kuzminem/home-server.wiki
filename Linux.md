@@ -16,7 +16,6 @@ deb http://mirror.yandex.ru/debian-security bookworm-security main
 
 ```
 APT::Get::Update::SourceListWarnings::NonFreeFirmware "false";
-
 ```
 
 `[sudo] apt update`
