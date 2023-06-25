@@ -12,7 +12,7 @@ deb http://mirror.yandex.ru/debian bookworm-updates main
 deb http://mirror.yandex.ru/debian-security bookworm-security main
 ```
 
-Отключаем ругань про "non-free-firmware": `sudo nano /etc/apt/apt.conf.d/no-bookworm-firmware.conf`
+Отключаем ругань про "non-free-firmware": `[sudo] nano /etc/apt/apt.conf.d/no-bookworm-firmware.conf`
 
 ```
 APT::Get::Update::SourceListWarnings::NonFreeFirmware "false";
