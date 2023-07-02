@@ -6,6 +6,12 @@
 
 Всё должно работать по http.
 
+tftp:
+```
+wget https://deb.debian.org/debian/dists/bookworm/main/installer-amd64/current/images/netboot/netboot.tar.gz
+sudo tar -C /srv/tftp -xzf netboot.tar.gz
+```
+
 ### 2. Нужен PXE-загрузчик.
 
 Делаем для UEFI.
