@@ -22,7 +22,5 @@ CLI: `http://192.168.1.1/a`
 
 ```
 ip dhcp pool _WEBADMIN next-server 192.168.1.23
-ip dhcp pool _WEBADMIN bootfile pxelinux.0
-
 ip dhcp pool _WEBADMIN bootfile debian-installer/amd64/bootnetx64.efi
 ```
