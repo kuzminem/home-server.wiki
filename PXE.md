@@ -28,6 +28,10 @@ ip dhcp pool _WEBADMIN bootfile debian-installer/amd64/bootnetx64.efi
 ```
 ip dhcp pool _WEBADMIN option 66 ascii 192.168.1.23
 ip dhcp pool _WEBADMIN option 67 ascii debian-installer/amd64/bootnetx64.efi
+```
+
+```
+ip dhcp pool _WEBADMIN option 66 hex 3139322e3136382e312e323300
 ip dhcp pool _WEBADMIN option 67 hex 64656269616e2d696e7374616c6c65722f616d6436342f626f6f746e65747836342e65666900
 ```
 
