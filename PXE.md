@@ -27,6 +27,8 @@ ip dhcp pool _WEBADMIN bootfile debian-installer/amd64/bootnetx64.efi
 
 Ноутбук HP грузится только если Network Boot Protocol <IPv4+IPv6 (UEFI)>
 
+***
+
 Теоретически, опции 66 и 67 должны выглядеть так:
 
 ```
