@@ -1,20 +1,13 @@
-### 1. Нужен PXE-сервер.
+### 1. Нужен tftp-сервер.
 
-Сервер должен отдать:
-* Загрузчик
-* Образ
+Есть плагин для Open Media Vault.
 
-Всё должно работать по http.
+### 2. Нужен PXE-загрузчик.
 
-tftp:
 ```
 wget https://deb.debian.org/debian/dists/bookworm/main/installer-amd64/current/images/netboot/netboot.tar.gz
 sudo tar -C /srv/tftp -xzf netboot.tar.gz
 ```
-
-### 2. Нужен PXE-загрузчик.
-
-Делаем для UEFI.
 
 ### 3. Нужно настроить DHCP на Keenetic.
 
