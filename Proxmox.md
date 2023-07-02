@@ -7,16 +7,7 @@
 
 Логин root, пароль &mdash; указанный при установке.
 
-### Подключить репозиторий Яндекс.
-
-
-Отредактировать список репозиториев: `apt edit-sources` (`nano /etc/apt/sources.list`).
-
-```
-deb http://mirror.yandex.ru/debian bullseye main
-deb http://mirror.yandex.ru/debian bullseye-updates main
-deb http://mirror.yandex.ru/debian-security bullseye-security main
-```
+[Подключить репозиторий Яндекс](https://github.com/kuzminem/home-server/wiki/Linux#%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81).
 
 ### Папки.
 
