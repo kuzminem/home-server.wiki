@@ -30,11 +30,11 @@ ip dhcp pool _WEBADMIN option 66 ascii 192.168.1.23
 ip dhcp pool _WEBADMIN option 67 ascii debian-installer/amd64/bootnetx64.efi
 ```
 
+ascii использовать нельзя. Нужно переводить в hex и добавлять в конце 00.
+
 ```
 ip dhcp pool _WEBADMIN option 66 hex 3139322e3136382e312e323300
 ip dhcp pool _WEBADMIN option 67 hex 64656269616e2d696e7374616c6c65722f616d6436342f626f6f746e65747836342e65666900
 ```
-
-ascii использовать нельзя. Нужно переводить в hex и добавлять в конце 00.
 
 Ноутбук HP грузится только если Network Boot Protocol <IPv4+IPv6 (UEFI)>
