@@ -1,6 +1,6 @@
 ### Установка.
 
-[Образ](https://www.proxmox.com/en/downloads/category/iso-images-pve).
+Качаем [образ](https://www.proxmox.com/en/downloads/category/iso-images-pve).
 
 После установки proxmox доступен по SSH и по web-интерфейсу на порту 8006.
 
