@@ -1,7 +1,6 @@
 ### Установка.
 
-* Качаем образ: [ISO Images](https://www.proxmox.com/en/downloads/category/iso-images-pve).
-* Делаем загрузочную флешку: [balenaEtcher](https://www.balena.io/etcher/).
+[Образ](https://www.proxmox.com/en/downloads/category/iso-images-pve).
 
 После установки proxmox доступен по SSH и по web-интерфейсу на порту 8006.
 
