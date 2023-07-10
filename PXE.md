@@ -1,5 +1,7 @@
 ### 1. Нужен tftp-сервер.
 
+`[sudo] apt install tftpd-hpa`
+
 Папка: `/srv/tftp/`
 
 ***
