@@ -8,7 +8,7 @@
 
 ### 2. Нужен PXE-загрузчик.
 
-`grub-mkimage --format=i386-pc-pxe --prefix=/srv/tftp/test --outpoot=test.boot`
+`grub-mkimage --format=i386-pc-pxe --prefix=/srv/tftp/test --output=test.boot`
 
 ***
 
