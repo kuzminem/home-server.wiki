@@ -15,7 +15,12 @@
 
 [sudo] grub-mknetdir --locales ru --net-directory=/srv/tftp
 
-[sudo] grub-mkimage --format=i386-pc-pxe --prefix=/boot/grub --output=/srv/tftp/boot/grub/x86_64-efi/test.boot
+[sudo] grub-mkconfig --output /srv/tftp/boot/grub.cfg
+
+[sudo] grub-mkimage --format=i386-pc-pxe \
+    --prefix=/boot/grub \
+    --output=/srv/tftp/boot/test.boot \
+    --config=grub.cfg
 ```
 
 ***
