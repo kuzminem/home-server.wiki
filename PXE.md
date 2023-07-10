@@ -11,9 +11,9 @@
 ### 2. Нужен PXE-загрузчик.
 
 ```
-[sudo] grub-mknetdir --net-directory=/srv/tftp
-
 [sudo] apt install grub-pc-bin
+
+[sudo] grub-mknetdir --net-directory=/srv/tftp
 
 [sudo] grub-mkimage --format=i386-pc-pxe --prefix=/boot/grub --output=/srv/tftp/boot/grub/x86_64-efi/test.boot
 ```
