@@ -23,8 +23,8 @@
 [sudo] grub-mkimage \
     --format=i386-pc-pxe \
     --prefix=/boot/grub \
-    --config=/srv/tftp/boot/grub.cfg \
-    --output=/srv/tftp/boot/test.boot
+    --config=/srv/tftp/boot/grub/grub.cfg \
+    --output=/srv/tftp/boot/grub/test.boot
 ```
 
 ### 3. Нужно настроить DHCP на Keenetic.
