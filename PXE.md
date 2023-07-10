@@ -1,8 +1,14 @@
 ### 1. Нужен tftp-сервер.
 
+Папка: `/srv/tftp/`
+
+***
+
 Есть плагин для Open Media Vault.
 
 ### 2. Нужен PXE-загрузчик.
+
+***
 
 ```
 wget https://deb.debian.org/debian/dists/bookworm/main/installer-amd64/current/images/netboot/netboot.tar.gz
