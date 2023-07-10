@@ -25,7 +25,8 @@
     --prefix=/boot/grub \
     --config=/srv/tftp/boot/grub/grub.cfg \
     --output=/srv/tftp/boot/grub/grub.pxe \
-    pxe
+    pxe \
+    pxecmd
 ```
 
 ### 3. Нужно настроить DHCP на Keenetic.
