@@ -12,7 +12,8 @@
 [sudo] grub-mknetdir --net-directory=/srv/tftp
 
 [sudo] apt install grub-pc-bin
-[sudo] grub-mkimage --format=i386-pc-pxe --prefix=/boot/grub --output=/srv/tftp/test.boot
+
+[sudo] grub-mkimage --format=i386-pc-pxe --prefix=/boot/grub --output=/srv/tftp/boot/grub/x86_64-efi/test.boot
 ```
 
 ***
