@@ -18,7 +18,7 @@
     --net-directory=/srv/tftp
 
 [sudo] grub-mkconfig \
-    --output /srv/tftp/boot/grub.cfg
+    --output /srv/tftp/boot/grub/grub.cfg
 
 [sudo] grub-mkimage \
     --format=i386-pc-pxe \
