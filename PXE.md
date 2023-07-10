@@ -13,21 +13,18 @@
 ```
 [sudo] apt install grub-pc-bin
 
-[sudo] grub-mknetdir --locales ru --net-directory=/srv/tftp
+[sudo] grub-mknetdir \
+    --locales ru \
+    --net-directory=/srv/tftp
 
-[sudo] grub-mkconfig --output /srv/tftp/boot/grub.cfg
+[sudo] grub-mkconfig \
+    --output /srv/tftp/boot/grub.cfg
 
-[sudo] grub-mkimage --format=i386-pc-pxe \
+[sudo] grub-mkimage \
+    --format=i386-pc-pxe \
     --prefix=/boot/grub \
     --config=/srv/tftp/boot/grub.cfg \
     --output=/srv/tftp/boot/test.boot
-```
-
-***
-
-```
-wget https://deb.debian.org/debian/dists/bookworm/main/installer-amd64/current/images/netboot/netboot.tar.gz
-sudo tar -C /srv/tftp -xzf netboot.tar.gz
 ```
 
 ### 3. Нужно настроить DHCP на Keenetic.
