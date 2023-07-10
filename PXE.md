@@ -8,7 +8,11 @@
 
 ### 2. Нужен PXE-загрузчик.
 
-`grub-mkimage --format=i386-pc-pxe --prefix=/srv/tftp/test --output=test.boot`
+```
+[sudo] grub-mknetdir --net-directory=/srv/tftp/
+
+[sudo] grub-mkimage --format=i386-pc-pxe --prefix=/srv/tftp/test --output=test.boot
+```
 
 ***
 
