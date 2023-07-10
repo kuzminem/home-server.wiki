@@ -19,8 +19,8 @@
 
 [sudo] grub-mkimage --format=i386-pc-pxe \
     --prefix=/boot/grub \
-    --output=/srv/tftp/boot/test.boot \
-    --config=grub.cfg
+    --config=/srv/tftp/boot/grub.cfg \
+    --output=/srv/tftp/boot/test.boot
 ```
 
 ***
