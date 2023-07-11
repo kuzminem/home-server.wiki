@@ -1,43 +1,36 @@
-### TFTP-сервер.
+### TFTP-сервер (Debian 12).
 
-`[sudo] apt install tftpd-hpa`
+```
+[sudo] apt install tftpd-hpa
+```
 
 Папка: `/srv/tftp/`
 
-***
-
-Есть плагин для Open Media Vault.
-
 ### Загрузчик.
 
-UEFI без Secure Boot:
+
+```
+[sudo] grub-mknetdir \
+  --net-directory=/srv/tftp/efi \
+  --directory=/usr/lib/grub/x86_64-efi \
+  --locales ru
+```
 
 ```
 [sudo] grub-mkimage \
   --format=x86_64-efi \
-  --prefix='(tftp,192.168.1.23)/boot/grub' \
+  --prefix='(tftp,192.168.1.23)/efi/boot/grub' \
   --output=/srv/tftp/grub.efi \
   efinet tftp
 ```
 
-Команда для Keenetic:
+### Меню (grub.cfg).
 
 ```
-ip dhcp pool _WEBADMIN bootfile grub.efi
+[sudo] nano /srv/tftp/efi/boot/grub/grub.cfg
 ```
 
 ```
-[sudo] apt install grub-pc-bin
-```
-
-### Меню.
-
-`/srv/tftp/boot/grub/grub.cfg`
-
-```
-set default=0
-set timeout=60
-
 menuentry 'EFI Firmware System Setup' $menuentry_id_option 'uefi-firmware' {
   fwsetup
 }
@@ -57,7 +50,7 @@ CLI: `http://192.168.1.1/a`
 
 ```
 ip dhcp pool _WEBADMIN next-server 192.168.1.23
-ip dhcp pool _WEBADMIN bootfile debian-installer/amd64/bootnetx64.efi
+ip dhcp pool _WEBADMIN bootfile grub.efi
 ```
 
 Ноутбук HP грузится только если Network Boot Protocol <IPv4+IPv6 (UEFI)>
