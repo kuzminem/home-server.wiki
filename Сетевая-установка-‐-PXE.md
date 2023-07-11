@@ -3,7 +3,11 @@
 ### 2. Загрузчик.
 
 ```
-[sudo] grub-mknetdir --net-directory=/srv/tftp --locales ru
+[sudo] grub-mknetdir \
+  --net-directory=/srv/tftp/pxe \
+  --directory=/usr/lib/grub/i386-pc
+
+  --locales ru
 
 [sudo] grub-mkimage \
   --format=i386-pc-pxe \
