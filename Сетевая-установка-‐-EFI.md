@@ -53,4 +53,4 @@ ip dhcp pool _WEBADMIN next-server 192.168.1.23
 ip dhcp pool _WEBADMIN bootfile grub.efi
 ```
 
-Ноутбук HP грузится только если Network Boot Protocol <IPv4+IPv6 (UEFI)>
+Ноутбук HP грузится, только если Network Boot Protocol <IPv4+IPv6 (UEFI)>
