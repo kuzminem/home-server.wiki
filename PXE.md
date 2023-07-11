@@ -19,11 +19,10 @@ sudo grub-mknetdir --net-directory=/srv/tftp --locales ru
 ```
 sudo grub-mkimage \
   --format=i386-pc-pxe \
-  --prefix=/boot/grub \
+  --directory=/usr/lib/grub/i386-pc/ \
+  --prefix='(tftp,192.168.1.23)/boot/grub' \
   --output=/srv/tftp/grub.pxe \
   pxe tftp
-
---prefix='(tftp,192.168.1.23)' \
 ```
 
 ```
@@ -34,13 +33,9 @@ ip dhcp pool _WEBADMIN bootfile grub.pxe
 
 ```
 [sudo] apt install grub-pc-bin
+```
 
-[sudo] grub-mknetdir \
-  --net-directory=/srv/tftp \
-  --subdir=/boot/grub \
-  --directory=/usr/lib/grub/x86_64-efi \
-  --locales ru
-
+```
 [sudo] grub-mkimage \
   --format=x86_64-efi \
   --prefix='(tftp,192.168.1.23)' \
@@ -50,14 +45,11 @@ ip dhcp pool _WEBADMIN bootfile grub.pxe
   --format=i386-pc-pxe \
   --config=/srv/tftp/grub.cfg \
   pxe
-
-[sudo] grub-mkconfig \
-  --output /srv/tftp/boot/grub/grub.cfg
 ```
 
 ### 3. Меню.
 
-`/srv/tftp/grub.cfg`
+`/srv/tftp/boot/grub/grub.cfg`
 
 ```
 set default=0
