@@ -10,29 +10,7 @@
 
 ### 2. Нужен PXE-загрузчик.
 
-```
-[sudo] grub-mknetdir --net-directory=/srv/tftp --locales ru
-```
-
-1. BIOS.
-
-```
-[sudo] grub-mkimage \
-  --format=i386-pc-pxe \
-  --prefix='(tftp,192.168.1.23)/boot/grub' \
-  --output=/srv/tftp/grub.pxe \
-  pxe tftp
-```
-
-Команда для Keenetic:
-
-```
-ip dhcp pool _WEBADMIN bootfile grub.pxe
-```
-
-2. UEFI.
-
-Без Secure Boot:
+UEFI без Secure Boot:
 
 ```
 [sudo] grub-mkimage \
