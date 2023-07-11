@@ -1,4 +1,4 @@
-### 1. Нужен tftp-сервер.
+### TFTP-сервер.
 
 `[sudo] apt install tftpd-hpa`
 
@@ -8,7 +8,7 @@
 
 Есть плагин для Open Media Vault.
 
-### 2. Нужен PXE-загрузчик.
+### Загрузчик.
 
 UEFI без Secure Boot:
 
@@ -30,7 +30,7 @@ ip dhcp pool _WEBADMIN bootfile grub.efi
 [sudo] apt install grub-pc-bin
 ```
 
-### 3. Меню.
+### Меню.
 
 `/srv/tftp/boot/grub/grub.cfg`
 
@@ -51,7 +51,7 @@ menuentry 'Shutdown' {
 }
 ```
 
-### 4. Нужно настроить DHCP на Keenetic.
+### Нужно настроить DHCP на Keenetic.
 
 CLI: `http://192.168.1.1/a`
 
