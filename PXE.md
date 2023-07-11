@@ -10,31 +10,42 @@
 
 ### 2. Нужен PXE-загрузчик.
 
+1. BIOS.
+
+```
+sudo grub-mknetdir --net-directory=/srv/tftp --locales ru
+
+
+```
+
+***
+
 ```
 [sudo] apt install grub-pc-bin
 
 [sudo] grub-mknetdir \
-    --net-directory=/srv/tftp \
-    --locales ru
+  --net-directory=/srv/tftp \
+  --subdir=/boot/grub \
+  --directory=/usr/lib/grub/x86_64-efi \
+  --locales ru
 
 [sudo] grub-mkimage \
-    --format=x86_64-efi \
-    --prefix='(tftp,192.168.1.23)' \
-    --output=/srv/tftp/grub.pxe \
-    exinet \
-    tftp
+  --format=x86_64-efi \
+  --prefix='(tftp,192.168.1.23)' \
+  --output=/srv/tftp/grub.efi \
+  efinet tftp
 
-    --format=i386-pc-pxe \
-    --config=/srv/tftp/grub.cfg \
-    pxe
+  --format=i386-pc-pxe \
+  --config=/srv/tftp/grub.cfg \
+  pxe
 
 [sudo] grub-mkconfig \
-    --output /srv/tftp/boot/grub/grub.cfg
+  --output /srv/tftp/boot/grub/grub.cfg
 ```
 
 ### 3. Меню.
 
-`/srv/tftp/boot/grub/grub.cfg`
+`/srv/tftp/grub.cfg`
 
 ```
 set default=0
