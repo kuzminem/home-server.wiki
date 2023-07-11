@@ -32,10 +32,11 @@ ip dhcp pool _WEBADMIN bootfile grub.pxe
 
 2. UEFI.
 
+Без Secure Boot:
+
 ```
 [sudo] grub-mkimage \
   --format=x86_64-efi \
-  --directory=/usr/lib/grub/x86_64-efi-signed \
   --prefix='(tftp,192.168.1.23)/boot/grub' \
   --output=/srv/tftp/grub.efi \
   efinet tftp
