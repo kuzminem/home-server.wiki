@@ -1,6 +1,8 @@
 ### TFTP-сервер.
 
-`[sudo] apt install tftpd-hpa`
+```
+[sudo] apt install tftpd-hpa
+```
 
 Папка: `/srv/tftp/`
 
@@ -17,7 +19,9 @@
   --net-directory=/srv/tftp/pxe \
   --directory=/usr/lib/grub/i386-pc \
   --locales ru
+```
 
+```
 [sudo] grub-mkimage \
   --format=i386-pc-pxe \
   --prefix='(tftp,192.168.1.23)/pxe/boot/grub' \
