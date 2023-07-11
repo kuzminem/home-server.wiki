@@ -36,7 +36,7 @@
   --format=i386-pc-pxe \
   --prefix='(tftp,192.168.1.23)/pxe/boot/grub' \
   --output=/srv/tftp/grub.pxe \
-  http iso9660 pxe tftp
+  http pxe tftp
 ```
 
 ### Меню (grub.cfg).
@@ -71,11 +71,9 @@ menuentry 'Windows Server 2012 R2' {
 menuentry 'GParted' {
   set isofile='(http,192.168.1.23)/images/gparted-live-1.5.0-1-amd64.iso'
   loopback loop $isofile
-  linux (loop)/live/vmlinuz boot=live iso-scan/filename=$isofile noprompt noeject
+  linux (loop)/live/vmlinuz boot=live
   initrd (loop)/live/initrd.img
 }
-
-# vga=788 ip=
 
 menuentry 'Reboot' {
   reboot
