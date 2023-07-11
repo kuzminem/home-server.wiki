@@ -10,7 +10,7 @@
 
 [sudo] grub-mkimage \
   --format=i386-pc-pxe \
-  --prefix='(tftp,192.168.1.23)/boot/grub' \
+  --prefix='(tftp,192.168.1.23)/pxe/boot/grub' \
   --output=/srv/tftp/grub.pxe \
   pxe tftp
 ```
