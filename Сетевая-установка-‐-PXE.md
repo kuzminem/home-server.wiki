@@ -17,7 +17,9 @@
 
 ### Меню (grub.cfg).
 
-`/srv/tftp/pxe/boot/grub/grub.cfg`
+```
+[sudo] nano /srv/tftp/pxe/boot/grub/grub.cfg
+```
 
 ```
 set default=0
