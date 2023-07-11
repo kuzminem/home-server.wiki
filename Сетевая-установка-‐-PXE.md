@@ -5,8 +5,7 @@
 ```
 [sudo] grub-mknetdir \
   --net-directory=/srv/tftp/pxe \
-  --directory=/usr/lib/grub/i386-pc
-
+  --directory=/usr/lib/grub/i386-pc \
   --locales ru
 
 [sudo] grub-mkimage \
