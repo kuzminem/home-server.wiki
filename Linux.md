@@ -25,11 +25,3 @@ deb http://mirror.yandex.ru/debian-security bookworm-security main non-free-firm
 chmod -R a-x /mnt/public
 chmod -R a+rwX /mnt/public
 ```
-
-### Управление правами ACL (Access Control List).
-
-Установка: `apt install acl`
-
-Посмотреть права ACL: `getfacl /mnt/public`
-
-Удалить права ACL: `setfacl -b /mnt/public/APP`
