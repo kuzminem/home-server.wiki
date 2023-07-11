@@ -24,6 +24,10 @@ sudo grub-mkimage \
   pxe tftp
 ```
 
+```
+ip dhcp pool _WEBADMIN bootfile grub.pxe
+```
+
 ***
 
 ```
