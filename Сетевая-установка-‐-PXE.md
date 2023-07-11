@@ -23,6 +23,14 @@
 set default=0
 set timeout=60
 
+menuentry 'Proxmox 8' {
+
+}
+
+menuentry 'Windows Server 2012 R2' {
+
+}
+
 menuentry 'Reboot' {
   reboot
 }
