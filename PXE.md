@@ -34,6 +34,8 @@
 
 ### 3. Меню.
 
+`/srv/tftp/boot/grub/grub.cfg`
+
 ```
 set default=0
 set timeout=60
