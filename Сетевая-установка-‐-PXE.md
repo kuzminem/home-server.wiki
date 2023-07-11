@@ -36,7 +36,7 @@
   --format=i386-pc-pxe \
   --prefix='(tftp,192.168.1.23)/pxe/boot/grub' \
   --output=/srv/tftp/grub.pxe \
-  http pxe tftp
+  http iso9660 pxe tftp
 ```
 
 ### Меню (grub.cfg).
@@ -46,9 +46,6 @@
 ```
 
 ```
-set default=0
-set timeout=60
-
 menuentry 'Normal boot' {
 
 }
