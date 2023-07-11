@@ -14,19 +14,39 @@
 [sudo] apt install grub-pc-bin
 
 [sudo] grub-mknetdir \
-    --locales ru \
-    --net-directory=/srv/tftp
+    --net-directory=/srv/tftp \
+    --locales ru
+
+[sudo] grub-mkimage \
+    --format=x86_64-efi \
+    --prefix='(tftp,192.168.1.23)' \
+    --output=/srv/tftp/grub.pxe \
+    exinet \
+    tftp
+
+    --format=i386-pc-pxe \
+    --config=/srv/tftp/grub.cfg \
+    pxe
 
 [sudo] grub-mkconfig \
     --output /srv/tftp/boot/grub/grub.cfg
+```
 
-[sudo] grub-mkimage \
-    --format=i386-pc-pxe \
-    --prefix=/boot/grub \
-    --config=/srv/tftp/boot/grub/grub.cfg \
-    --output=/srv/tftp/boot/grub/grub.pxe \
-    pxe \
-    pxecmd
+```
+set default=0
+set timeout=60
+
+menuentry 'EFI Firmware System Setup' $menuentry_id_option 'uefi-firmware' {
+  fwsetup
+}
+
+menuentry 'Reboot' {
+  reboot
+}
+
+menuentry 'Shutdown' {
+  halt
+}
 ```
 
 ### 3. Нужно настроить DHCP на Keenetic.
