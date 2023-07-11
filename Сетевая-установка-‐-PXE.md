@@ -34,6 +34,11 @@ menuentry 'Install Fedora Linux (Classic)' --class fedora --class gnu-linux --cl
   initrd16 fedora-x86_64/initrd.img
 }
 
+menuentry 'Install Proxmox VE (Console)' --class debian --class gnu-linux --class gnu --class os {
+	linux	/boot/linux26 ro ramdisk_size=16777216 rw quiet splash=silent proxtui
+	initrd	/boot/initrd.img
+}
+
 menuentry 'Proxmox 8' {
 
 }
