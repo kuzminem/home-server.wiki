@@ -1,6 +1,6 @@
-### 1. TFTP-сервер.
+### TFTP-сервер.
 
-### 2. Загрузчик.
+### Загрузчик.
 
 ```
 [sudo] grub-mknetdir \
@@ -15,7 +15,7 @@
   pxe tftp
 ```
 
-### 3. Меню (grub.cfg).
+### Меню (grub.cfg).
 
 `/srv/tftp/pxe/boot/grub/grub.cfg`
 
@@ -40,7 +40,7 @@ menuentry 'Shutdown' {
 }
 ```
 
-### 4. Настройка Keenetic.
+### Настройка Keenetic.
 
 CLI: `http://192.168.1.1/a`
 
