@@ -1,4 +1,6 @@
-### TFTP-сервер (Debian 12).
+Делаем сервер на Debian 12.
+
+### TFTP-сервер.
 
 ```
 [sudo] apt install tftpd-hpa
@@ -6,7 +8,7 @@
 
 Папка: `/srv/tftp/`
 
-### HTTP-сервер (Apache Debian 12).
+### HTTP-сервер (Apache).
 
 ```
 [sudo] mkdir /var/www/html/images
