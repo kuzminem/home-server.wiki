@@ -36,6 +36,10 @@ menuentry 'Windows Server 2012 R2' {
 
 }
 
+menuentry 'GParted' {
+
+}
+
 menuentry 'Reboot' {
   reboot
 }
