@@ -44,7 +44,7 @@ menuentry 'Shutdown' {
 }
 ```
 
-### Нужно настроить DHCP на Keenetic.
+### Настройка Keenetic.
 
 CLI: `http://192.168.1.1/a`
 
@@ -55,7 +55,7 @@ ip dhcp pool _WEBADMIN bootfile grub.efi
 
 Ноутбук HP грузится только если Network Boot Protocol <IPv4+IPv6 (UEFI)>
 
-***
+### DHCP.
 
 Теоретически, опции 66 и 67 должны выглядеть так:
 
