@@ -32,6 +32,8 @@
     --output /srv/tftp/boot/grub/grub.cfg
 ```
 
+### 3. Меню.
+
 ```
 set default=0
 set timeout=60
@@ -49,7 +51,7 @@ menuentry 'Shutdown' {
 }
 ```
 
-### 3. Нужно настроить DHCP на Keenetic.
+### 4. Нужно настроить DHCP на Keenetic.
 
 CLI: `http://192.168.1.1/a`
 
