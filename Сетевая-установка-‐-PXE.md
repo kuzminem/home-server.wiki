@@ -23,6 +23,11 @@
 set default=0
 set timeout=60
 
+menuentry 'Install Fedora Linux (Classic)' --class fedora --class gnu-linux --class gnu --class os {
+  linux16 fedora-x86_64/vmlinuz inst.repo=http://dl.fedoraproject.org/pub/fedora/linux/releases/35/Everything/x86_64/os/ inst.stage2=http://dl.fedoraproject.org/pub/fedora/linux/releases/35/Everything/x86_64/os/ ip=dhcp
+  initrd16 fedora-x86_64/initrd.img
+}
+
 menuentry 'Proxmox 8' {
 
 }
