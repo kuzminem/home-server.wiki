@@ -1,4 +1,4 @@
-### TFTP-сервер.
+### TFTP-сервер (Debian 12).
 
 ```
 [sudo] apt install tftpd-hpa
