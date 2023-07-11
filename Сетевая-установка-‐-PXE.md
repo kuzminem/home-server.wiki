@@ -2,6 +2,16 @@
 
 ### 2. Загрузчик.
 
+```
+[sudo] grub-mknetdir --net-directory=/srv/tftp --locales ru
+
+[sudo] grub-mkimage \
+  --format=i386-pc-pxe \
+  --prefix='(tftp,192.168.1.23)/boot/grub' \
+  --output=/srv/tftp/grub.pxe \
+  pxe tftp
+```
+
 ### 3. Меню.
 
 ### 4. Настройка Keenetic.
