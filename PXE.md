@@ -26,6 +26,8 @@
   --directory=/usr/lib/grub/i386-pc/ \
 ```
 
+Команда для Keenetic:
+
 ```
 ip dhcp pool _WEBADMIN bootfile grub.pxe
 ```
@@ -39,6 +41,8 @@ ip dhcp pool _WEBADMIN bootfile grub.pxe
   --output=/srv/tftp/grub.efi \
   efinet tftp
 ```
+
+Команда для Keenetic:
 
 ```
 ip dhcp pool _WEBADMIN bootfile grub.efi
