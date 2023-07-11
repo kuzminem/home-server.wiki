@@ -6,6 +6,14 @@
 
 Папка: `/srv/tftp/`
 
+### HTTP-сервер (Apache Debian 12).
+
+```
+[sudo] mkdir /var/www/html/images
+```
+
+Копируем нужные образы в `/var/www/html/images`, они будут доступны так: `http://192.168.1.23/images/gparted-live-1.5.0-1-amd64.iso`
+
 ### Загрузчик.
 
 `grub-mknetdir: ошибка: /usr/lib/grub/i386-pc/modinfo.sh не существует. Укажите --target или --directory.`
