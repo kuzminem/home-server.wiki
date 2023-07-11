@@ -10,12 +10,18 @@
 
 ### 2. Нужен PXE-загрузчик.
 
+```
+sudo grub-mknetdir --net-directory=/srv/tftp --locales ru
+```
+
 1. BIOS.
 
 ```
-sudo grub-mknetdir --net-directory=/srv/tftp --locales ru
-
-
+sudo grub-mkimage \
+  --format=i386-pc-pxe \
+  --prefix='(tftp,192.168.1.23)' \
+  --output=/srv/tftp/grub.pxe \
+  pxe tftp
 ```
 
 ***
