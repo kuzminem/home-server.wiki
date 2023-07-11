@@ -35,9 +35,13 @@ ip dhcp pool _WEBADMIN bootfile grub.pxe
 ```
 [sudo] grub-mkimage \
   --format=x86_64-efi \
-  --prefix='(tftp,192.168.1.23)' \
+  --prefix='(tftp,192.168.1.23)/boot/grub' \
   --output=/srv/tftp/grub.efi \
   efinet tftp
+```
+
+```
+ip dhcp pool _WEBADMIN bootfile grub.efi
 ```
 
 ```
