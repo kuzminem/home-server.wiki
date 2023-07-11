@@ -11,29 +11,26 @@
 ### 2. Нужен PXE-загрузчик.
 
 ```
-sudo grub-mknetdir --net-directory=/srv/tftp --locales ru
+[sudo] grub-mknetdir --net-directory=/srv/tftp --locales ru
 ```
 
 1. BIOS.
 
 ```
-sudo grub-mkimage \
+[sudo] grub-mkimage \
   --format=i386-pc-pxe \
-  --directory=/usr/lib/grub/i386-pc/ \
   --prefix='(tftp,192.168.1.23)/boot/grub' \
   --output=/srv/tftp/grub.pxe \
   pxe tftp
+
+  --directory=/usr/lib/grub/i386-pc/ \
 ```
 
 ```
 ip dhcp pool _WEBADMIN bootfile grub.pxe
 ```
 
-***
-
-```
-[sudo] apt install grub-pc-bin
-```
+2. UEFI.
 
 ```
 [sudo] grub-mkimage \
@@ -41,10 +38,10 @@ ip dhcp pool _WEBADMIN bootfile grub.pxe
   --prefix='(tftp,192.168.1.23)' \
   --output=/srv/tftp/grub.efi \
   efinet tftp
+```
 
-  --format=i386-pc-pxe \
-  --config=/srv/tftp/grub.cfg \
-  pxe
+```
+[sudo] apt install grub-pc-bin
 ```
 
 ### 3. Меню.
