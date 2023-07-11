@@ -72,7 +72,10 @@ menuentry 'Windows Server 2012 R2' {
 }
 
 menuentry 'GParted' {
-
+  set isofile='http://192.168.1.23/images/gparted-live-1.5.0-1-amd64.iso'
+  loopback loop $isofile
+  linux (loop)/live/vmlinuz boot=live config union=overlay username=user components noswap noeject vga=788 ip= net.ifnames=0 toram=filesystem.squashfs findiso=$isofile
+  initrd (loop)/live/initrd.img
 }
 
 menuentry 'Reboot' {
