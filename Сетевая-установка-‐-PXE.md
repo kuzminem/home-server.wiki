@@ -9,6 +9,7 @@
 `grub-mknetdir: ошибка: /usr/lib/grub/i386-pc/modinfo.sh не существует. Укажите --target или --directory.`
 
 ```
+[sudo] apt install grub-pc-bin
 ```
 
 ```
