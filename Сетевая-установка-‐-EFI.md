@@ -31,7 +31,7 @@
 ```
 
 ```
-menuentry 'EFI Firmware System Setup' $menuentry_id_option 'uefi-firmware' {
+menuentry 'UEFI Settings' {
   fwsetup
 }
 
