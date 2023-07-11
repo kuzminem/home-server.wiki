@@ -15,7 +15,22 @@
   pxe tftp
 ```
 
-### 3. Меню.
+### 3. Меню (grub.cfg).
+
+`/srv/tftp/pxe/boot/grub/grub.cfg`
+
+```
+set default=0
+set timeout=60
+
+menuentry 'Reboot' {
+  reboot
+}
+
+menuentry 'Shutdown' {
+  halt
+}
+```
 
 ### 4. Настройка Keenetic.
 
