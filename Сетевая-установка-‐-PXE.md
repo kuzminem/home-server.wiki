@@ -71,7 +71,7 @@ menuentry 'Windows Server 2012 R2' {
 menuentry 'GParted' {
   set isofile='(http,192.168.1.23)/images/gparted-live-1.5.0-1-amd64.iso'
   loopback loop $isofile
-  linux (loop)/live/vmlinuz boot=live
+  linux (loop)/live/vmlinuz boot=live iso-scan/filename=$isofile
   initrd (loop)/live/initrd.img
 }
 
