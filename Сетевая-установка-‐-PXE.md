@@ -50,18 +50,9 @@ menuentry 'Normal boot' {
 
 }
 
-menuentry 'Install Fedora Linux (Classic)' --class fedora --class gnu-linux --class gnu --class os {
-  linux16 fedora-x86_64/vmlinuz inst.repo=http://dl.fedoraproject.org/pub/fedora/linux/releases/35/Everything/x86_64/os/ inst.stage2=http://dl.fedoraproject.org/pub/fedora/linux/releases/35/Everything/x86_64/os/ ip=dhcp
-  initrd16 fedora-x86_64/initrd.img
-}
-
 menuentry 'Install Proxmox VE (Console)' --class debian --class gnu-linux --class gnu --class os {
-	linux	/boot/linux26 ro ramdisk_size=16777216 rw quiet splash=silent proxtui
-	initrd	/boot/initrd.img
-}
-
-menuentry 'Proxmox 8' {
-
+  linux /boot/linux26 ro ramdisk_size=16777216 rw quiet splash=silent proxtui
+  initrd /boot/initrd.img
 }
 
 menuentry 'Windows Server 2012 R2' {
@@ -69,9 +60,9 @@ menuentry 'Windows Server 2012 R2' {
 }
 
 menuentry 'GParted' {
-  set isofile='(http,192.168.1.23)/images/gparted-live-1.5.0-1-amd64.iso'
-  loopback loop $isofile
-  linux (loop)/live/vmlinuz boot=live iso-scan/filename=$isofile
+  set isofile='images/gparted-live-1.5.0-1-amd64.iso'
+  loopback loop (http,192.168.1.23)$isofile
+  linux (loop)/live/vmlinuz boot=live config union=aufs noswap noprompt ip=frommedia toram=filesystem.squashfs findiso=${isofile}
   initrd (loop)/live/initrd.img
 }
 
