@@ -46,7 +46,7 @@
 ```
 
 ```
-menuentry 'Normal boot' {
+# menuentry 'Normal boot' {
 
 }
 
@@ -55,12 +55,10 @@ menuentry 'Install Proxmox VE (Console)' --class debian --class gnu-linux --clas
   initrd /boot/initrd.img
 }
 
-menuentry 'Windows Server 2012 R2' {
-
-}
+# menuentry 'Windows Server 2012 R2' {}
 
 menuentry 'GParted' {
-  http
+  insmod http
   set isofile='/images/gparted-live-1.5.0-1-amd64.iso'
   loopback loop (http,192.168.1.23)$isofile
   linux (loop)/live/vmlinuz boot=live config union=aufs noswap noprompt ip=frommedia toram=filesystem.squashfs findiso=${isofile}
