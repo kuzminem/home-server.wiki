@@ -1,6 +1,6 @@
 ### TFTP-сервер (Debian 12).
 
-```
+```Shell
 [sudo] apt install tftpd-hpa
 ```
 
@@ -9,14 +9,14 @@
 ### Загрузчик.
 
 
-```
+```Shell
 [sudo] grub-mknetdir \
   --net-directory=/srv/tftp/efi \
   --directory=/usr/lib/grub/x86_64-efi \
   --locales ru
 ```
 
-```
+```Shell
 [sudo] grub-mkimage \
   --format=x86_64-efi \
   --prefix='(tftp,192.168.1.23)/efi/boot/grub' \
@@ -26,11 +26,11 @@
 
 ### Меню (grub.cfg).
 
-```
+```Shell
 [sudo] nano /srv/tftp/efi/boot/grub/grub.cfg
 ```
 
-```
+```Shell
 menuentry 'UEFI Settings' {
   fwsetup
 }
