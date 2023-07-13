@@ -45,7 +45,7 @@
 [sudo] nano /srv/tftp/pxe/boot/grub/grub.cfg
 ```
 
-```
+```bash
 # menuentry 'Normal boot' {
 
 }
