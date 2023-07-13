@@ -2,7 +2,7 @@
 
 ### TFTP-сервер.
 
-```
+```Shell
 [sudo] apt install tftpd-hpa
 ```
 
@@ -10,7 +10,7 @@
 
 ### HTTP-сервер (Apache).
 
-```
+```Shell
 [sudo] mkdir /var/www/html/images
 ```
 
@@ -20,18 +20,18 @@
 
 `grub-mknetdir: ошибка: /usr/lib/grub/i386-pc/modinfo.sh не существует. Укажите --target или --directory.`
 
-```
+```Shell
 [sudo] apt install grub-pc-bin
 ```
 
-```
+```Shell
 [sudo] grub-mknetdir \
   --net-directory=/srv/tftp/pxe \
   --directory=/usr/lib/grub/i386-pc \
   --locales ru
 ```
 
-```
+```Shell
 [sudo] grub-mkimage \
   --format=i386-pc-pxe \
   --prefix='(tftp,192.168.1.23)/pxe/boot/grub' \
@@ -41,7 +41,7 @@
 
 ### Меню (grub.cfg).
 
-```
+```Shell
 [sudo] nano /srv/tftp/pxe/boot/grub/grub.cfg
 ```
 
