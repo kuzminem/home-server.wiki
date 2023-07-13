@@ -45,17 +45,15 @@
 [sudo] nano /srv/tftp/pxe/boot/grub/grub.cfg
 ```
 
-```shell
-# menuentry 'Normal boot' {
+```
+# menuentry 'Normal boot' {}
 
-}
+# menuentry 'Windows Server 2012 R2' {}
 
 menuentry 'Install Proxmox VE (Console)' --class debian --class gnu-linux --class gnu --class os {
   linux /boot/linux26 ro ramdisk_size=16777216 rw quiet splash=silent proxtui
   initrd /boot/initrd.img
 }
-
-# menuentry 'Windows Server 2012 R2' {}
 
 menuentry 'GParted' {
   insmod http
