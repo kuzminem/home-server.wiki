@@ -1,4 +1,6 @@
-### TFTP-сервер (Debian 12).
+Делаем сервер на Debian 12.
+
+### TFTP-сервер.
 
 ```Shell
 [sudo] apt install tftpd-hpa
@@ -7,7 +9,6 @@
 Папка: `/srv/tftp/`
 
 ### Загрузчик.
-
 
 ```Shell
 [sudo] grub-mknetdir \
