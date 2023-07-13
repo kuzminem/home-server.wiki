@@ -45,7 +45,7 @@
 [sudo] nano /srv/tftp/pxe/boot/grub/grub.cfg
 ```
 
-```
+```Shell
 # menuentry 'Normal boot' {}
 
 # menuentry 'Windows Server 2012 R2' {}
