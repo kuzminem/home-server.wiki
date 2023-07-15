@@ -22,7 +22,7 @@ menuentry "Ubuntu" {
   insmod loopback
   insmod http
   set isofile=/images/ubuntu-22.04.2-desktop-amd64.iso
-  loopback loop (tftp,192.168.1.23)$isofile
+  loopback loop (http,192.168.1.23)$isofile
   linux (loop)/casper/vmlinuz boot=casper iso-scan/filename=$isofile
   initrd (loop)/casper/initrd.lz
 }
