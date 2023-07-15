@@ -10,6 +10,7 @@ sudo mount -o loop /home/eugene/ubuntu-22.04.2-desktop-amd64.iso /srv/tftp/ubunt
 ```
 
 `/srv/tftp/ubuntu/EFI/boot/bootx64.efi`
+
 `/srv/tftp/ubuntu/EFI/boot/grubx64.efi`
 
 ```Shell
