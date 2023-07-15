@@ -8,6 +8,12 @@
 
 Папка: `/srv/tftp/`
 
+Перезапустить сервер:
+
+```
+[sudo] systemctl restart tftpd-hpa
+```
+
 ### Загрузчик.
 
 ```Shell
