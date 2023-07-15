@@ -15,5 +15,5 @@ sudo mount -o loop /home/eugene/ubuntu-22.04.2-desktop-amd64.iso /srv/tftp/ubunt
 
 ```Shell
 ip dhcp pool _WEBADMIN next-server 192.168.1.23
-ip dhcp pool _WEBADMIN bootfile ubuntu/EFI/boot/bootx64.efi
+ip dhcp pool _WEBADMIN bootfile ubuntu/EFI/boot/grubx64.efi
 ```
