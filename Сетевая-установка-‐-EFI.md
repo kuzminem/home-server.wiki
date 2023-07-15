@@ -32,6 +32,10 @@
 ```
 
 ```Shell
+menuentry 'Boot from disk' {
+  exit 1
+}
+
 menuentry 'UEFI Settings' {
   fwsetup
 }
