@@ -19,10 +19,10 @@ http://192.168.1.23/images/ubuntu-22.04.2-desktop-amd64.iso
 
 ```Shell
 menuentry "Ubuntu" {
-set isofile=/images/ubuntu-22.04.2-desktop-amd64.iso
-loopback loop (tftp,192.168.1.23)$isofile
-linux (loop)/casper/vmlinuz boot=casper iso-scan/filename=$isofile noeject noprompt --
-initrd (loop)/casper/initrd.lz
+  set isofile=/images/ubuntu-22.04.2-desktop-amd64.iso
+  loopback loop (tftp,192.168.1.23)$isofile
+  linux (loop)/casper/vmlinuz boot=casper iso-scan/filename=$isofile noeject noprompt --
+  initrd (loop)/casper/initrd.lz
 }
 ```
 
