@@ -32,11 +32,11 @@
 ```
 
 ```Shell
-menuentry 'Boot from disk' {
+menuentry 'Boot from next volume' {
   exit 1
 }
 
-menuentry 'UEFI Settings' {
+menuentry 'UEFI Firmware Settings' {
   fwsetup
 }
 
