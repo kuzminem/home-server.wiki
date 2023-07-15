@@ -10,7 +10,7 @@ http://192.168.1.23/images/ubuntu-22.04.2-desktop-amd64.iso
 ```
 
 ```Shell
-[sudo] grub-mkimage \
+sudo grub-mkimage \
   --format=x86_64-efi \
   --prefix='(tftp,192.168.1.23)/ubuntu/boot/grub' \
   --output=/srv/tftp/ubuntu.efi \
