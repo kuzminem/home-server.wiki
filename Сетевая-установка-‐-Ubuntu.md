@@ -11,4 +11,9 @@ sudo mount -o loop /home/eugene/ubuntu-22.04.2-desktop-amd64.iso /mnt/ubuntu-iso
 sudo ln -s /mnt/ubuntu-iso /srv/tftp/ubuntu
 ```
 
-`/srv/tftp/ubuntu/EFI/boot/bootx64.efi`
+`/srv/tftp/ubuntu/EFI/boot/bootx64.efi (grubx64.efi)`
+
+```Shell
+ip dhcp pool _WEBADMIN next-server 192.168.1.23
+ip dhcp pool _WEBADMIN bootfile ubuntu/EFI/boot/bootx64.efi
+```
