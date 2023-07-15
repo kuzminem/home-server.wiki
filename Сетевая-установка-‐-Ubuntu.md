@@ -3,6 +3,13 @@ Debian 12.
 http://192.168.1.23/images/ubuntu-22.04.2-desktop-amd64.iso
 
 ```Shell
+[sudo] grub-mknetdir \
+  --net-directory=/srv/tftp/ubuntu \
+  --directory=/usr/lib/grub/x86_64-efi \
+  --locales ru
+```
+
+```Shell
 [sudo] grub-mkimage \
   --format=x86_64-efi \
   --prefix='(tftp,192.168.1.23)/ubuntu/boot/grub' \
