@@ -4,16 +4,13 @@ HTTP не  получилось `http://192.168.1.23/images/ubuntu-22.04.2-deskt
 
 NFS
 
-```
+```Shell
 sudo apt install nfs-kernel-server
 
 sudo mkdir --parents /srv/nfs/images
 sudo chown -R nobody:nogroup /srv/nfs
 sudo nano /etc/exports
-```
-
-```
-/srv/nfs 192.168.1.0/27(ro,fsid=0,no_subtree_check,all_squash)
+  /srv/nfs 192.168.1.0/27(ro,fsid=0,no_subtree_check,all_squash)
 ```
 
 ```Shell
