@@ -2,7 +2,13 @@ Debian 12.
 
 HTTP не  получилось `http://192.168.1.23/images/ubuntu-22.04.2-desktop-amd64.iso`
 
-NFS `sudo apt install nfs-kernel-server`
+NFS
+
+```
+sudo apt install nfs-kernel-server
+
+sudo mkdir /srv/nfs
+```
 
 ```Shell
 [sudo] grub-mknetdir \
@@ -12,7 +18,7 @@ NFS `sudo apt install nfs-kernel-server`
 ```
 
 ```Shell
-sudo grub-mkimage \
+[sudo] grub-mkimage \
   --format=x86_64-efi \
   --prefix='(tftp,192.168.1.23)/ubuntu/boot/grub' \
   --output=/srv/tftp/ubuntu.efi \
