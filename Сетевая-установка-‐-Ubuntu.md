@@ -1,6 +1,8 @@
 Debian 12.
 
-`http://192.168.1.23/images/ubuntu-22.04.2-desktop-amd64.iso`
+HTTP не  получилось `http://192.168.1.23/images/ubuntu-22.04.2-desktop-amd64.iso`
+
+NFS `sudo apt install nfs-kernel-server`
 
 ```Shell
 [sudo] grub-mknetdir \
