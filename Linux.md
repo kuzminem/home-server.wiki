@@ -7,9 +7,9 @@
 Отредактировать список репозиториев: `apt edit-sources`.
 
 ```
-deb http://mirror.yandex.ru/debian bookworm main non-free-firmware
-deb http://mirror.yandex.ru/debian bookworm-updates main non-free-firmware
-deb http://mirror.yandex.ru/debian-security bookworm-security main non-free-firmware
+deb http://mirror.yandex.ru/debian stable main
+deb http://mirror.yandex.ru/debian stable-updates main
+deb http://mirror.yandex.ru/debian-security stable-security main
 ```
 
 Или переписать:
