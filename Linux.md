@@ -20,7 +20,7 @@ deb http://mirror.yandex.ru/debian stable-updates main contrib non-free-firmware
 deb http://mirror.yandex.ru/debian-security stable-security main contrib non-free-firmware' > /etc/apt/sources.list
 ```
 
-`[sudo] apt update`
+`apt update`
 
 ### Права на папки.
 
