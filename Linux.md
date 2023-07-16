@@ -4,7 +4,7 @@
 
 ### Подключить репозиторий Яндекс.
 
-Отредактировать список репозиториев: `[sudo] apt edit-sources` (`[sudo] nano /etc/apt/sources.list`).
+Отредактировать список репозиториев: `apt edit-sources`.
 
 ```
 deb http://mirror.yandex.ru/debian bookworm main non-free-firmware
