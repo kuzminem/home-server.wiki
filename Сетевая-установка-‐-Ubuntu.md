@@ -28,7 +28,7 @@ GRUB.
   efinet tftp
 ```
 
-```
+```Shell
 sudo nano /srv/tftp/ubuntu/boot/grub/grub.cfg
 ```
 
@@ -37,11 +37,10 @@ menuentry 'Ubuntu 22' {
   insmod efi_gop
   insmod efinet
   insmod ext2
-  insmod http
   insmod loopback
 
   set isofile='/images/ubuntu-22.04.2-desktop-amd64.iso'
-  loopback loop (http,192.168.1.23)$isofile
+  loopback loop (nfs,192.168.1.23)$isofile
   linux (loop)/casper/vmlinuz boot=casper ip=dhcp iso-scan/filename=$isofile
   initrd (loop)/casper/initrd
 }
