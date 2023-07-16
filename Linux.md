@@ -12,6 +12,8 @@ deb http://mirror.yandex.ru/debian bookworm-updates main non-free-firmware
 deb http://mirror.yandex.ru/debian-security bookworm-security main non-free-firmware
 ```
 
+Или переписать:
+
 ```
 echo 'deb http://mirror.yandex.ru/debian bookworm main non-free-firmware
 deb http://mirror.yandex.ru/debian bookworm-updates main non-free-firmware
