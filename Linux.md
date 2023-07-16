@@ -13,8 +13,8 @@ deb http://mirror.yandex.ru/debian-security bookworm-security main non-free-firm
 ```
 
 ```
-echo 'deb http://mirror.yandex.ru/debian bookworm main non-free-firmware\n \
-deb http://mirror.yandex.ru/debian bookworm-updates main non-free-firmware\n \
+echo 'deb http://mirror.yandex.ru/debian bookworm main non-free-firmware
+deb http://mirror.yandex.ru/debian bookworm-updates main non-free-firmware
 deb http://mirror.yandex.ru/debian-security bookworm-security main non-free-firmware' > /etc/apt/sources.list
 ```
 
