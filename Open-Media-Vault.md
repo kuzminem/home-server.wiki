@@ -8,21 +8,10 @@
 Машина:
 
 ```
-boot: order=scsi0
-cores: 4
-hotplug: 0
 machine: q35
-memory: 10240
-meta: creation-qemu=7.2.0,ctime=1687535462
-name: pxe-server
-net0: virtio=96:CB:3F:A4:75:96,bridge=vmbr0,firewall=1
-numa: 0
-ostype: l26
 scsi0: local-lvm:vm-202-disk-0,backup=0,discard=on,iothread=1,size=16G,ssd=1
 scsihw: virtio-scsi-single
 smbios1: uuid=b4817d7d-3006-4512-84eb-c82e332eb5d9
-sockets: 1
-tablet: 0
 vga: std,memory=4
 ```
 
