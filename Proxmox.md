@@ -27,7 +27,7 @@ Datacenter &mdash; proxmox &mdash; local (proxmox) &mdash; ISO Images.
 | Параметр          | UEFI                                 | BIOS                                 |
 |-------------------|--------------------------------------|--------------------------------------|
 | BIOS              | OVMF (UEFI)                          | Default (SeaBIOS)                    |
-| Display           | VirtIO-GPU (virtio,memory=4)         | Standard VGA (virtio,memory=4)       |
+| Display           | VirtIO-GPU (virtio,memory=4)         | Standard VGA (std,memory=4)          |
 | Machine           | q35                                  | q35                                  |
 | SCSI Controller   | VirtIO SCSI single                   | VirtIO SCSI single                   |
 | Hard Disk (scsi0) | backup=0,discard=on,iothread=1,ssd=1 | backup=0,discard=on,iothread=1,ssd=1 |
