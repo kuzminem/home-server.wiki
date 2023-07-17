@@ -1,19 +1,9 @@
 ### Установка.
 
-Устанавливаем в Proxmox. Вариантов два:
+Устанавливаем в BIOS-машину в Proxmox. Вариантов два:
 
 1. Качаем [образ](https://sourceforge.net/projects/openmediavault/files/latest/download) и выкладываем в [папку](https://github.com/kuzminem/home-server/wiki/Proxmox#%D0%BF%D0%B0%D0%BF%D0%BA%D0%B8) `/var/lib/vz/template/iso/`
 2. Указываем путь к образу `https://sourceforge.net/projects/openmediavault/files/6.0.24` `openmediavault_6.0.24-amd64.iso`
-
-Машина:
-
-```
-machine: q35
-scsi0: local-lvm:vm-202-disk-0,backup=0,discard=on,iothread=1,size=16G,ssd=1
-scsihw: virtio-scsi-single
-smbios1: uuid=b4817d7d-3006-4512-84eb-c82e332eb5d9
-vga: std,memory=4
-```
 
 [Подключить репозиторий Яндекс](https://github.com/kuzminem/home-server/wiki/Linux#%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9-%D1%8F%D0%BD%D0%B4%D0%B5%D0%BA%D1%81).
 
