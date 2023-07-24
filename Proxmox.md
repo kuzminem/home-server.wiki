@@ -1,6 +1,6 @@
 ### Установка.
 
-Качаем [образ](https://www.proxmox.com/en/downloads/category/iso-images-pve).
+Качаем [образ](https://www.proxmox.com/en/downloads/category/iso-images-pve), записываем в режиме DD, втыкаем в USB 2.0.
 
 После установки proxmox доступен по SSH и по web-интерфейсу на порту 8006.
 
