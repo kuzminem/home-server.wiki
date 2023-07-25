@@ -6,7 +6,9 @@
 
 Логин root, пароль &mdash; указанный при установке.
 
-Настройка репозиториев:
+### Репозитории.
+
+`apt edit-sources`
 
 ```
 deb http://mirror.yandex.ru/debian bookworm main contrib non-free-firmware
