@@ -7,17 +7,9 @@
 Отредактировать список репозиториев: `apt edit-sources`.
 
 ```
-deb http://mirror.yandex.ru/debian stable main contrib non-free-firmware
-deb http://mirror.yandex.ru/debian stable-updates main contrib non-free-firmware
-deb http://mirror.yandex.ru/debian-security stable-security main contrib non-free-firmware
-```
-
-Или переписать:
-
-```
-echo 'deb http://mirror.yandex.ru/debian stable main contrib non-free-firmware
-deb http://mirror.yandex.ru/debian stable-updates main contrib non-free-firmware
-deb http://mirror.yandex.ru/debian-security stable-security main contrib non-free-firmware' > /etc/apt/sources.list
+deb http://mirror.yandex.ru/debian bookworm main contrib non-free-firmware
+deb http://mirror.yandex.ru/debian bookworm-updates main contrib non-free-firmware
+deb http://mirror.yandex.ru/debian-security bookworm-security main contrib non-free-firmware
 ```
 
 `apt update`
