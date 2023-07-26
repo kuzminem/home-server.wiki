@@ -61,4 +61,6 @@ System - omv-extras
 
 [ v ] Docker repo
 
-OpenMediaVault compose plugin
+Устанавливаем OpenMediaVault compose plugin
+
+Services - Compose - Settings - Reinstall Docker
