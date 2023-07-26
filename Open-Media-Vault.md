@@ -55,14 +55,4 @@ Storage - Shared Folders
 
 Services - SMB/CIFS
 
-### Portainer.
-
-System - omv-extras
-* Portainer - Install
-
-### Ошибка с запуском docker.
-
-Если ругается на apparmor, то
-```
-apt install apparmor-utils
-```
+### Docker.
