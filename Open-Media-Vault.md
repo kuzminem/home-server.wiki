@@ -16,7 +16,9 @@ deb http://mirror.yandex.ru/debian/ bullseye-updates main contrib non-free
 deb http://mirror.yandex.ru/debian-security bullseye-security main contrib non-free
 ```
 
-Закомментить единственную строку в `nano /etc/apt/sources.list.d/openmediavault-kernel-backports.list`
+```Shell
+nano /etc/apt/sources.list.d/openmediavault-kernel-backports.list
+```
 
 Установить extras: `wget -O - https://github.com/OpenMediaVault-Plugin-Developers/packages/raw/master/install | bash`
 
