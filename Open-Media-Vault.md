@@ -43,9 +43,11 @@ System - omv-extras
 * apt clean
 
 ### Плагины.
-Плагины появляются в Services.
+
 1. MiniDLNA
 2. Reset Permissions
+
+Плагины появляются в Services.
 
 ### Создать шару.
 
