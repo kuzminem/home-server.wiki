@@ -20,6 +20,10 @@ deb http://mirror.yandex.ru/debian-security bullseye-security main contrib non-f
 nano /etc/apt/sources.list.d/openmediavault-kernel-backports.list
 ```
 
+```Shell
+# deb https://deb.debian.org/debian bullseye-backports main contrib non-free
+```
+
 Установить extras: `wget -O - https://github.com/OpenMediaVault-Plugin-Developers/packages/raw/master/install | bash`
 
 Удалить deb-пакет из домашней папки root: `rm openmediavault-omvextrasorg_latest_all6.deb`
