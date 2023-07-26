@@ -1,9 +1,12 @@
 ### Сборка докер-контейнера Transmission для [Open Media Vault](https://github.com/kuzminem/home-server/wiki/Open-Media-Vault).
 
 Файл docker-compose.yml.
+
 ```yml
 version: "2.1"
+
 services:
+
   transmission:
     image: lscr.io/linuxserver/transmission:latest
     container_name: transmission
@@ -19,6 +22,7 @@ services:
       - /srv/dev-disk-by-uuid-3b84a32d-e677-4cb8-aa43-fe41c55862b9/public/Transmission/watch:/watch
       - /srv/dev-disk-by-uuid-3b84a32d-e677-4cb8-aa43-fe41c55862b9/public/Transmission/settings:/config
 ```
+
 В папке с файлом выполнить команду `docker compose create`
 
 ### Настройка.
