@@ -39,11 +39,15 @@ rm openmediavault-omvextrasorg_latest_all6.deb
 ```
 
 System - omv-extras
+
+[ v ] Docker repo
+
 * Disable backports
 * apt clean
 
 ### Плагины.
 
+1. Compose
 1. MiniDLNA
 2. Reset Permissions
 
@@ -58,11 +62,5 @@ Storage - Shared Folders
 Services - SMB/CIFS
 
 ### Docker.
-
-System - omv-extras
-
-[ v ] Docker repo
-
-Устанавливаем OpenMediaVault compose plugin
 
 Services - Compose - Settings - Reinstall Docker
