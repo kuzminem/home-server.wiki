@@ -60,3 +60,5 @@ Services - SMB/CIFS
 System - omv-extras
 
 [ v ] Docker repo
+
+OpenMediaVault compose plugin
