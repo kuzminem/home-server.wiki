@@ -6,13 +6,15 @@
 
 Отредактировать список репозиториев: `apt edit-sources`.
 
-```
+```Shell
 deb http://mirror.yandex.ru/debian bookworm main contrib non-free-firmware
 deb http://mirror.yandex.ru/debian bookworm-updates main contrib non-free-firmware
 deb http://mirror.yandex.ru/debian-security bookworm-security main contrib non-free-firmware
 ```
 
-`apt update`
+```Shell
+apt update
+```
 
 ### Права на папки.
 
@@ -21,7 +23,14 @@ deb http://mirror.yandex.ru/debian-security bookworm-security main contrib non-f
 Смена владельца: `chown -R root:root /mnt/public`
 
 Дать права:
-```
+```Shell
 chmod -R a-x /mnt/public
 chmod -R a+rwX /mnt/public
+```
+### Ошибка с запуском docker.
+
+Если ругается на apparmor, то
+
+```Shell
+apt install apparmor-utils
 ```
