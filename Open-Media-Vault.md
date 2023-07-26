@@ -53,6 +53,12 @@ System - omv-extras
 
 Плагины появляются в Services.
 
+### Диск.
+
+```Shell
+qm set 121 -scsi1 /dev/disk/by-id/ata-ST4000DX001-1CE168_Z300ZGBC
+```
+
 ### Создать шару.
 
 Storage - File Systems
