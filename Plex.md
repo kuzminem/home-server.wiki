@@ -3,9 +3,12 @@
 volumes можно посмотреть в Open Media Vault - Storage - Shared Folders.
 
 Файл docker-compose.yml.
+
 ```yml
 version: "2.1"
+
 services:
+
   plex:
     image: lscr.io/linuxserver/plex:latest
     container_name: plex
@@ -20,6 +23,7 @@ services:
     volumes:
       - /srv/dev-disk-by-uuid-3b84a32d-e677-4cb8-aa43-fe41c55862b9/public/Plex:/mnt/plex
 ```
+
 В папке с файлом выполнить команду `docker compose create`
 
 ### Настройка.
