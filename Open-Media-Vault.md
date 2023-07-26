@@ -1,6 +1,6 @@
 ### Установка.
 
-Proxmox нужен Secure Boot. У OMV нет Secure Boot, поэтому делаем машину с SeaBIOS.
+Делаем машину с `SeaBIOS`, потому что для `OVMF (UEFI)` нужен Secure Boot, а у OMV его нет.
 
 [Образ](https://sourceforge.net/projects/openmediavault/files/latest/download).
 
