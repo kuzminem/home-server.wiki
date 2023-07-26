@@ -24,24 +24,28 @@ nano /etc/apt/sources.list.d/openmediavault-kernel-backports.list
 # deb https://deb.debian.org/debian bullseye-backports main contrib non-free
 ```
 
-Установить extras: `wget -O - https://github.com/OpenMediaVault-Plugin-Developers/packages/raw/master/install | bash`
+```Shell
+apt update
+```
 
-Удалить deb-пакет из домашней папки root: `rm openmediavault-omvextrasorg_latest_all6.deb`
+### Extras.
+
+```Shell
+wget -O - https://github.com/OpenMediaVault-Plugin-Developers/packages/raw/master/install | bash
+```
+
+```Shell
+rm openmediavault-omvextrasorg_latest_all6.deb
+```
 
 System - omv-extras
 * Settings - [ ] Backports
 * apt clean
 
-Выключить vault.
-Удалить cdrom, отредактировать порядок загрузки.
-Включить.
-
 ### Плагины.
 Плагины появляются в Services.
 1. MiniDLNA
 2. Reset Permissions
-
-Обновиться.
 
 ### Создать шару.
 
