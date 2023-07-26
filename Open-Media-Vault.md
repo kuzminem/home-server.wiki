@@ -28,7 +28,7 @@ nano /etc/apt/sources.list.d/openmediavault-kernel-backports.list
 apt update
 ```
 
-### Extras.
+### OMV-Extras.
 
 ```Shell
 wget -O - https://github.com/OpenMediaVault-Plugin-Developers/packages/raw/master/install | bash
@@ -39,7 +39,7 @@ rm openmediavault-omvextrasorg_latest_all6.deb
 ```
 
 System - omv-extras
-* Settings - [ ] Backports
+* Disable backports
 * apt clean
 
 ### Плагины.
