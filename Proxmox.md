@@ -42,6 +42,32 @@ Datacenter &mdash; proxmox &mdash; local (proxmox) &mdash; ISO Images.
 | Hard Disk (scsi0) | backup=0,discard=on,iothread=1,ssd=1 | backup=0,discard=on,iothread=1,ssd=1 |
 | EFI Disk          | Add                                  | Remove                               |
 
+### Создать машину.
+
+```
+qm create 903
+-name test-name
+-ostype l26
+-cdrom local:iso/debian-12.1.0-amd64-DVD-1.iso,media=cdrom,size=3900480K
+-machine q35
+-bios ovmf
+-efidisk0: local-lvm:vm-903-disk-0,efitype=4m,pre-enrolled-keys=1,size=4M
+-vga virtio,memory=4
+-scsihw virtio-scsi-single
+-agent 1
+-scsi0 local-lvm:vm-903-disk-1,backup=0,discard=on,iothread=1,size=16G,ssd=1
+-sockets 1
+-cores 4
+-cpu host
+-numa 0
+-memory 8192
+-balloon 4096
+-net0 virtio=CE:34:AB:77:B7:D2,bridge=vmbr0,firewall=1
+-boot order=ide2;scsi0
+-hotplug 0
+-tablet 0
+```
+
 ### Пробросить диск в виртуальную машину.
 
 `ls -l /dev/disk/by-id/`
