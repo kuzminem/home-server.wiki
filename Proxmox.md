@@ -51,7 +51,7 @@ qm create 903
 -cdrom local:iso/debian-12.1.0-amd64-DVD-1.iso,media=cdrom,size=3900480K
 -machine q35
 -bios ovmf
--efidisk0: local-lvm:vm-903-disk-0,efitype=4m,pre-enrolled-keys=1,size=4M
+-efidisk0 local-lvm:vm-903-disk-0,efitype=4m,pre-enrolled-keys=1,size=4M
 -vga virtio,memory=4
 -scsihw virtio-scsi-single
 -agent 1
