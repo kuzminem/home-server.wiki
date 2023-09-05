@@ -45,27 +45,24 @@ Datacenter &mdash; proxmox &mdash; local (proxmox) &mdash; ISO Images.
 ### Создать машину.
 
 ```
-qm create 903
--name test-name
--ostype l26
--cdrom local:iso/debian-12.1.0-amd64-DVD-1.iso,media=cdrom,size=3900480K
--machine q35
--bios ovmf
--efidisk0 local-lvm:vm-903-disk-0,efitype=4m,pre-enrolled-keys=1,size=4M
--vga virtio,memory=4
--scsihw virtio-scsi-single
+qm create 903 /
+-balloon 4096 -memory 8192 /
+-sockets 1 -cores 4 -cpu host /
+-bios ovmf /
+-vga virtio,memory=4 /
+-machine q35 /
+-scsihw virtio-scsi-single /
+-cdrom none,media=cdrom /
+-scsi0 local-lvm:vm-903-disk-1,backup=0,discard=on,iothread=1,size=16G,ssd=1 /
+-net0 virtio=CE:34:AB:77:B7:D2,bridge=vmbr0,firewall=1 /
+-efidisk0 local-lvm:vm-903-disk-0,efitype=4m,pre-enrolled-keys=1,size=4M /
+
+-name template-server /
+-ostype l26 /
+-boot order=ide2;scsi0 /
+-tablet 0 /
+-hotplug 0 /
 -agent 1
--scsi0 local-lvm:vm-903-disk-1,backup=0,discard=on,iothread=1,size=16G,ssd=1
--sockets 1
--cores 4
--cpu host
--numa 0
--memory 8192
--balloon 4096
--net0 virtio=CE:34:AB:77:B7:D2,bridge=vmbr0,firewall=1
--boot order=ide2;scsi0
--hotplug 0
--tablet 0
 ```
 
 ### Пробросить диск в виртуальную машину.
